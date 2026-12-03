@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>글 목록 | 편안한 일상</title>
+  <meta name="description" content="편안한 일상의 모든 글을 하루의 시간대별로 모아 볼 수 있어요.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem("theme");if(t){document.documentElement.setAttribute("data-theme",t)}}catch(e){}</script>
+</head>
+<body>
+  <a class="skip-link" href="#content">본문으로 바로가기</a>
+  <div id="site-header"></div>
+
+  <main id="content" class="page">
+    <div class="container wide">
+      <h1>글 목록</h1>
+      <p class="section-sub">하루의 시간대나 주제를 골라서 읽어 보세요.</p>
+      <div class="filters" id="filters" role="group" aria-label="분류 고르기"></div>
+      <div class="cards" id="post-list"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="data/posts.js"></script>
+  <script src="data/naver-posts.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/posts.js"></script>
+</body>
+</html>
